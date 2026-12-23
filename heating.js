@@ -3,7 +3,7 @@
   "use strict";
 
   /* ── Settings: the number every "Text" button messages ── */
-  var PHONE = "+15062381661";
+  var PHONE = "+16474031462";
 
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };

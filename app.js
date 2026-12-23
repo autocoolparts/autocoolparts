@@ -213,7 +213,7 @@ function showAllCategories() {
 /* ── PRODUCT CARD ────────────────────────────────────────── */
 function makeWhatsAppUrl(productName) {
     const text = `Hello,\nI am interested in the ${productName}. Please share more details and pricing.`;
-    return `https://api.whatsapp.com/send/?phone=15062381661&text=${encodeURIComponent(text)}&type=phone_number&app_absent=0`;
+    return `https://api.whatsapp.com/send/?phone=16474031462&text=${encodeURIComponent(text)}&type=phone_number&app_absent=0`;
 }
 
 function createProductCard(product) {
