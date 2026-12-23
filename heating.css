@@ -399,10 +399,6 @@ input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius
 .hm-cta .btn { padding: 18px 10px; font-size: 19px; white-space: nowrap; letter-spacing: 0.05em; }
 .hm-reply { grid-area: reply; font: 400 13px/1.4 var(--mono); color: var(--ice); text-align: center; }
 
-.hm-store { padding-block: 28px 0; text-align: center; }
-.hm-store h3 { font-size: clamp(26px, 7vw, 38px); font-weight: 700; }
-.hm-store a { display: inline-block; padding: 8px 0; text-decoration: none; }
-.hm-store .ember { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; }
 .hm-sec { padding-block: 56px; }
 .hm-sec .sec-head { margin-bottom: 24px; }
 .hm-sec .sec-head h2 { font-size: clamp(32px, 8vw, 56px); }
